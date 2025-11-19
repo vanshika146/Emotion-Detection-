@@ -1,4 +1,4 @@
-# Project Title
+# Emotion Detection 
 
 This project detects human emotions from images using deep learning and computer vision. It uses Python, OpenCV, and DeepFace to 
 identify emotions such as happy, sad, angry, neutral, surprise, etc. The system processes an input image, analyzes facial expressions,
